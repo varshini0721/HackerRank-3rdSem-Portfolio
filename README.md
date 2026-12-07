@@ -1,4 +1,3 @@
-
 # HackerRank 3rd Semester Portfolio
 
 **Name:** Varshini  
@@ -38,7 +37,7 @@ C
 
 ## HackerRank Profile
 
-[View My HackerRank Profile]https://www.hackerrank.com/profile/varshinivarsha81
+[View My HackerRank Profile](https://www.hackerrank.com/profile/varshinivarsha81)
 
 ## Screenshots
 
@@ -51,3 +50,5 @@ Accepted submission screenshots and HackerRank badge screenshots are available i
 - Understood bitwise XOR operations.
 - Learned to analyze time and space complexity.
 - Practiced solving algorithmic problems using C.
+
+
